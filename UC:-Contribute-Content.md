@@ -1,6 +1,6 @@
-<!-- Copy and paste this content into a new wiki page for each use case -->
-
 **Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
+
+This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content and specifying how it may be used by others.
 
 **Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->
 
