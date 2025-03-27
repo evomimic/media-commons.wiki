@@ -25,6 +25,6 @@ UC: Stewards...
 
 ## Value Proposition
 
-* Amplify Common Messaging to the WOrld
-* Extend the Reach of Creative COntent
-* Reduce Effort to P{rouce image-rich social media posts, newsletters, blogs, websites, etc.
+* Amplify Common Messaging to the World
+* Extend the Reach of Creative Content
+* Reduce Effort to Produce image-rich social media posts, newsletters, blogs, websites, etc.
