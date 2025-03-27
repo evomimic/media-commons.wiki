@@ -11,5 +11,20 @@ The core concept is the creation of a _**shared image commons**_ among organizat
 
 The use cases in scope for the initial prototype are shown in the following diagram.
 
+## Actors
 
+Content Contributor (some degree of categorizing and mapping to themes))
+Steward
+Content Curator - Commons (additional categorization of contributing content, additional dimensions beyond that what  was said by the contibutors)  WHere do these themes come from??   Maybe "curating themes" (Commons ontologists?)
+Content Curator - Organization
+Content Re-user (Propagator)
 
+## Use Case List
+
+UC: Stewards...
+
+## Value Proposition
+
+* Amplify Common Messaging to the WOrld
+* Extend the Reach of Creative COntent
+* Reduce Effort to P{rouce image-rich social media posts, newsletters, blogs, websites, etc.
