@@ -1,4 +1,4 @@
-**Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
+**Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case --> This use case enables Commons Content Curator to organize content on multiple TBD dimensions, such as Planetary Memes, UN SDGs, Pro-Social Principals, Ostrums\'s Characteristics of a Commons.
 
 **Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->
 
