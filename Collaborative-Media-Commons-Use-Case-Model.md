@@ -14,8 +14,11 @@ The use cases in scope for the initial prototype are shown in the following diag
 ## Actors
 
 Content Contributor (some degree of categorizing and mapping to themes))
+
 Steward
-Content Curator - Commons (additional categorization of contributing content, additional dimensions beyond that what  was said by the contibutors)  WHere do these themes come from??   Maybe "curating themes" (Commons ontologists?)
+
+Content Curator - Commons (additional categorization of contributing content, additional dimensions beyond that what  was said by the contibutors)  WHere do these themes come from??   Maybe "curating themes" (Commons ontologists?)  ontology -> facilitate mutual understanding
+
 Content Curator - Organization
 Content Re-user (Propagator)
 
