@@ -1,6 +1,6 @@
 **Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->  This use case enables Organization's Content Curator to organize Media Commons Content from the perspective of their organization (e.g. the "messaging" that organization wants to propagate the Media Content). 
 
-**Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->
+**Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ --> Meredith
 
 **Preconditions:** <!-- What is assumed to be true prior to the start of this use case -->
 
