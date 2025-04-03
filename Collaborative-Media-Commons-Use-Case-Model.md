@@ -1,4 +1,5 @@
-This is the home page for initial Collaborative Media Commons Use Case Model. See [Concept Doc](https://docs.google.com/document/d/1ywqsWO1RN4HObEU1S9t85x7SVmcXxiNE1w_-9Ur8cDA/edit?usp=sharing) for a conceptual overview of the Media Commons.
+This is the home page for initial Collaborative Media Commons Use Case Model. See [Concept Doc](https://docs.google.com/document/d/1ywqsWO1RN4HObEU1S9t85x7SVmcXxiNE1w_-9Ur8cDA/edit?usp=sharing) for a conceptual overview of the Media Commons. The Media Commons effort is proceeding in parallel and we'll need to catch this moving train: [Evolutionary Leaders Media Commons](https://docs.google.com/document/d/13153rtxRsdolmMLFRZ7fiqTRmy-xsW3-/edit?pli=1)
+
 
 The intent is to sketch an initial set of use case flows that can be used to rapidly configure a Catalist prototype. The use case flows can then be used to structure a demo of the system for potential participants in the Media Commons.
 
