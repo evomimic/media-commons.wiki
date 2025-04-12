@@ -1,6 +1,6 @@
 <!-- Copy and paste this content into a new wiki page for each use case -->
 
-**Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->  This Use Case enables the Content Reuser to obtain content from the Media Commons Library for desemination to the broader public across one or more media channels (Insta Gram, You Tube, etc...).  
+**Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->  This Use Case enables the Steward to add an Organization to the Commons.  It begins with invoking Add Org to Commons and concludes with the Organization successfully appearing in the List of Commons Members. 
 
 **Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->Content Reuser
 
