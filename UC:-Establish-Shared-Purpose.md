@@ -1,8 +1,8 @@
 <!-- Copy and paste this content into a new wiki page for each use case -->
 
-**Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->  This Use Case enables the Content Reuser to obtain content from the Media Commons Library for desemination to the broader public across one or more media channels (Insta Gram, You Tube, etc...).  
+**Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->   
 
-**Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->Content Reuser
+**Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->
 
 **Preconditions:** <!-- What is assumed to be true prior to the start of this use case -->
 
