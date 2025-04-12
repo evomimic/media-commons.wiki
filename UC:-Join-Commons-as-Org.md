@@ -2,7 +2,7 @@
 
 **Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->  This Use Case enables the Steward to add an Organization to the Commons.  It begins with invoking Add Org to Commons and concludes with the Organization successfully appearing in the List of Commons Members. 
 
-**Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->Content Reuser
+**Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->Steward
 
 **Preconditions:** <!-- What is assumed to be true prior to the start of this use case -->
 
