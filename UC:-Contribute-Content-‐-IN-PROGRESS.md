@@ -22,8 +22,7 @@ This use case enables Content Contributor to contribute one or more images to th
 
 1. This use case starts when a Content Contributor invokes the Add Content function.
 1. The system presents the Contribute Content Page that offers them the choice to either upload a file or to specify it's URL.
-1. <!-- the Contribute Content page will be hyperlinked to the wireframe includes at the bottom of this use case. -->
-1. The actor chooses the Provide URL Option
+1. <!-- the Contribute Content page will be hyperlinked to the wireframe includes at the bottom of this use case. --> The actor chooses the Provide URL Option
 1. The system presents a browser of the Actor's File System.
 1. The actor navigates their file system to locate the file to upload.
 1. The actor indicates the file (or files?) to upload to the system.
