@@ -22,13 +22,19 @@ This use case enables Content Contributor to contribute one or more images to th
 
 1. This use case starts when a Content Contributor invokes the Add Content function.
 1. The system presents the Contribute Content Page that offers them the choice to either upload a file or to specify it's URL.
-1. <!-- the Contribute Content page will be hyperlinked to the wireframe includes at the bottom of this use case. --> The actor chooses the Provide URL Option
-
+1. <!-- the Contribute Content page will be hyperlinked to the wireframe includes at the bottom of this use case. --> 
+1. The actor chooses the Provide URL Option
+1. The actor selects the Provide URL for the Add Content option.
+1.  The system displays a means for web page navigation.
+1.  The actor navigates the web to the desired URL, and cut-and-pastes the URL for the Content into the system.
 1. The system acknowledges successful acceptance of the added content.
+
 The actor provides evidence of their authorization to use the content.
 The system acknowledges receipt of the Authorization to Use.
 1. The actor selects Terms of Use Option from the Contribute Content Page [TBD sub-page].
 The system displays a page that offers them the choice to either upload a file with the terms, specify a URL containing the terms, or select from a drop down list of Widely-Used Copy Right Agreements.
+
+1.  The system acknowledges receipt of the Terms of Use
 
 1. This use case ends when the added content can be successfully reviewed, to include the license authorization(s), terms of use, and Creators Classification.
 
@@ -40,10 +46,11 @@ The system displays a page that offers them the choice to either upload a file w
 1. The actor indicates the file (or files?) to upload to the system.
 End of Upload a File of Content option
 
-Provide a URL for the Terms of Use (file?)
+Provide a URL for the Terms of Use (file?) alternate flow
 1.  The actor selects the Provide URL for the Terms of Use option.
 1.  The system displays a means for web page navigation.
-1.  The actor navigates the web to the desired URL, and cut-and-pastes the URL into the system
+1.  The actor navigates the web to the desired URL, and cut-and-pastes the URL for the Terms of Use into the system.
+End of Provide a URL for the Terms of Use alternate flow
 
 Upload Terms of Use (file?) alternate flow
 1. The actor selects the Upload Terms of Use option
