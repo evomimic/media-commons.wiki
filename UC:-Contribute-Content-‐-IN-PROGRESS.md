@@ -7,7 +7,7 @@ This use case enables Content Contributor to contribute one or more images to th
 
 **Preconditions:** <!-- What is assumed to be true prior to the start of this use case -->
 
-* Actor is a member of the Commons with a role that grants them permission, and a place (e.g. folder/space) to contribute content (see UC: Add Individual to Commons).
+* Actor is a member of the Commons with a role that grants them permission to contribute content, and a place to store content (e.g. a dedicated folder) (see UC: Add Individual to Commons).
 
 **Post-conditions:**
 * 
@@ -22,17 +22,18 @@ This use case enables Content Contributor to contribute one or more images to th
 
 1. This use case starts when a Content Contributor invokes the Add Content function.
 1. The system presents the Contribute Content Page that offers them the choice to either upload a file or to specify it's URL.
-1. <!-- the Contribute Content page will be hyperlinked to the wireframe includes at the bottom of this use case. --> 
+1. <!-- the Contribute Content page will be hyperlinked to the wireframe included at the bottom of this use case. --> 
 1. The actor chooses the Provide URL Option
-1. The actor selects the Provide URL for the Add Content option.
-1.  The system displays a means for web page navigation.
-1.  The actor navigates the web to the desired URL, and cut-and-pastes the URL for the Content into the system.
-1. The system acknowledges successful acceptance of the added content.
+1. The system displays a means for web page navigation.
+1. The actor navigates the web to the desired URL, and cut-and-pastes the URL for the Content into the system.
+1. The system acknowledges successful acceptance of the added content
+1.  The system prompts the actor for their License (authorization) to Contribute this specific content to the Media Commons with a choice to either Upload the Authorization, or Provide URL to the Authorization. 
 
-The actor provides evidence of their authorization to use the content.
+The actor provides evidence of their authorization to use (add) this specific content.
 The system acknowledges receipt of the Authorization to Use.
-1. The actor selects Terms of Use Option from the Contribute Content Page [TBD sub-page].
-The system displays a page that offers them the choice to either upload a file with the terms, specify a URL containing the terms, or select from a drop down list of Widely-Used Copy Right Agreements.
+1. The system prompts the actor to specify Terms of Use (for others to use this specific content) by displaying a choice to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, or 4) enter text that specifies the terms.
+1. The actor selects Option from the Contribute Content Page [TBD sub-page].
+The system displays a page that 
 
 1.  The system acknowledges receipt of the Terms of Use
 
