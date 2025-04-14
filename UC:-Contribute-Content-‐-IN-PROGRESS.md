@@ -31,7 +31,7 @@ This use case enables Content Contributor to contribute one or more images to th
 
 The actor provides evidence of their authorization to use (add) this specific content.
 The system acknowledges receipt of the Authorization to Use.
-1. The system prompts the actor to specify Terms of Use (for others to use this specific content) by displaying a choice to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, or 4) enter text that specifies the terms.
+1. The system prompts the actor to specify Terms of Use (for others to use this specific content) by displaying a choice to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, or 4) enter text for a Custom Terms of Use.
 1. The actor selects Option from the Contribute Content Page [TBD sub-page].
 The system displays a page that 
 
