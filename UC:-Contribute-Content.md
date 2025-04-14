@@ -22,7 +22,7 @@ This use case enables Content Contributor to contribute one or more images to th
 1. This use case starts when a Content Contributor invokes the submit content function.
 1. The system presents the Contribute Content Page that offers them the choice to upload a file or specify it's URL.
 1. <!-- the Contribute Content page will be hyperlinked to the wireframe includes at the bottom of this use case. -->
-user picks 
+The actor picks 
 system responds if uplaod file follow alternate flow name.  Main flow continues with URL option.
 
 1. 1.  This use case ends.
