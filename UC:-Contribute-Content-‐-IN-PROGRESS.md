@@ -15,7 +15,7 @@ This use case enables Content Contributor to contribute one or more images to th
 
 
 **Assumptions:**
-The system already has a list of Widely-Used Copy Right Agreements
+The system already has a selection list of Widely-Used Copy Right Agreements
 
 This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimensions they feel are appropriate to their submission.  At the conclusion of this use case, the contributors content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
 
