@@ -24,18 +24,27 @@ This use case enables Content Contributor to contribute one or more images to th
 1. The system presents the Contribute Content Page that offers them the choice to either upload a file or to specify it's URL.
 1. <!-- the Contribute Content page will be hyperlinked to the wireframe includes at the bottom of this use case. --> The actor chooses the Provide URL Option
 1. The system presents a browser of the Actor's File System.
-1. The actor navigates their file system to locate the file to upload.
+1. The actor navigates their file system to locate the file(s) to upload.
 1. The actor indicates the file (or files?) to upload to the system.
-
 1. The system acknowledges successful acceptance of the added content.
+The actor provides evidence of their authorization to use the content.
+The system acknowledges receipt of the Authorization to Use.
+1. The actor selects Terms of Use Option from the Contribute Content Page [TBD sub-page].
+The system displays a page that offers them the choice to either upload a file with the terms, specify a URL containing the terms, or select from a drop down list of Widely-Used Copy Right Agreements.
 
-1. This use case ends when the system acknowledges successful acceptance of the added content.
+1. This use case ends when the added content can be successfully reviewed, to include the license authorization(s), terms of use, and Creators Classification.
 
 ## Alternate Flows
 
 
 
-Upload a File option
+Upload a File of Content option
+
+Provide a URL for the Terms of Use (file?)
+
+Upload Terms of Use (file?)
+
+
 
 ## Wireframes
 
