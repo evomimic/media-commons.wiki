@@ -7,7 +7,7 @@ This use case enables Content Contributor to contribute one or more images to th
 
 **Preconditions:** <!-- What is assumed to be true prior to the start of this use case -->
 
-* Actor is a member of the Commons with a role that grants them permission (and a place e.g. folder/space) to contribute content (see UC: Add Individual to Commons).
+* Actor is a member of the Commons with a role that grants them permission, and a place (e.g. folder/space) to contribute content (see UC: Add Individual to Commons).
 
 **Post-conditions:**
 * 
@@ -21,12 +21,12 @@ This use case enables Content Contributor to contribute one or more images to th
 ## Main Flow
 
 1. This use case starts when a Content Contributor invokes the Add Content function.
-1. The system presents the Contribute Content Page that offers them the choice to upload a file or specify it's URL.
+1. The system presents the Contribute Content Page that offers them the choice to either upload a file or to specify it's URL.
 1. <!-- the Contribute Content page will be hyperlinked to the wireframe includes at the bottom of this use case. -->
 1. The actor chooses the Provide URL Option
-The system presents a browser of the Actor's File System.
-The actor navigates their file system to locate the file to upload.
-The actor indicates the file (or files?) to upload to the system.
+1. The system presents a browser of the Actor's File System.
+1. The actor navigates their file system to locate the file to upload.
+1. The actor indicates the file (or files?) to upload to the system.
 
 1. The system acknowledges successful acceptance of the added content.
 
