@@ -1,6 +1,6 @@
 **Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
 
-This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimensions they feel are appropriate to their submission.  At the conclusion of this use case, the contributors content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
+This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimensions they feel are appropriate to this specific contribution.  At the conclusion of this use case, the contributors content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
 
 **Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->
 * Content Contributor
@@ -17,7 +17,7 @@ This use case enables Content Contributor to contribute one or more images to th
 **Assumptions:**
 The system has a selection list of Widely-Used Copy Right Agreements
 
-This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimensions they feel are appropriate to their submission.  At the conclusion of this use case, the contributors content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
+This use case... and tagged with the Creator's Classification Dimensions.
 
 ## Main Flow
 
@@ -26,17 +26,17 @@ This use case enables Content Contributor to contribute one or more images to th
 1. <!-- the Contribute Content page will be hyperlinked to the wireframe included at the bottom of this use case. --> 
 1. The actor chooses the Provide URL Option
 1. The system displays a means for web page navigation.
-1. The actor navigates the web to the desired URL, and cut-and-pastes the URL for the Content into the system.
+1. The actor navigates the web to the desired URL, and cut-and-pastes the URL into the system.
 1. The system acknowledges successful acceptance of the added content.
 
-Note:  For the following steps in the use case; There is no requirement that the actor specify the license to use/contribute the content, or the terms of use, at the time the content is placed into the Media Commons.  Minutes, even days, may pass before the actor gets all the information entered into the system.  But, the content must not be available for others to use until a License (authorization to contribute), _and_  Terms of Use have been associated with the content (Info-Pending Content becomes Contributed Content?).
+Note:  For the following steps in the use case; There is no requirement that the actor specify the license to use/contribute the content, or the terms of use (by others), at the time the content is placed into the Media Commons.  Minutes, even days, may pass before the actor gets all the information entered into the system.  But, the content must not be available for others to use until a License (authorization to contribute), _and_  Terms of Use have been associated with the content (Info-Pending Content becomes Contributed Content?).
 
-1. The system displays License Needed (i.e. authorization to contribute this specific content to the Media Commons) with a choice to either Upload the License (authorization), to Provide URL to the License (authorization)., indicate Original Work (of the actor), or "I'll Provide it Later".  
+1. The system displays "License Needed" (i.e. authorization to contribute this specific content to the Media Commons) with a choice to either Upload the License (authorization), to Provide URL to the License (authorization)., indicate Original Work (of the actor), or "I'll Provide it Later".  
 1. The actor selects the Original Work Option.
-1. The system acknowledges that it will classify the License to Use/Contribute as Original Work of the Content Contributor.
+1. The system acknowledges that it will classify the License to Use(Contribute) as "Original Work" of the Content Contributor.
 
 
-1. The system displays Terms of Use Needed (for others to use this specific content) with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, or 4) Compose Custom Terms of Use (enter text).
+1. The system displays Terms of Use Needed (for others to use this specific content) with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, 4) Compose Custom Terms of Use (enter text), or 5) I'll provide it Later".
 1. The actor chooses to use the drop down list and the system displays a scrollable table of Widely-Used Copy Right Agreements.  Each entry in the table has a Name, Short Description, and the ability for the actor to access the complete description.
 The actor reviews the list and selects one (and only one) Widely-Used Copy Right Agreement.
 The system displays the selected agreement Name and Short Description.
