@@ -28,13 +28,15 @@ This use case enables Content Contributor to contribute one or more images to th
 1. The system displays a means for web page navigation.
 1. The actor navigates the web to the desired URL, and cut-and-pastes the URL for the Content into the system.
 1. The system acknowledges successful acceptance of the added content.
-1. The system prompts the actor for their License (authorization) to Contribute this specific content to the Media Commons with a choice to either Upload the Authorization, to Provide URL to the Authorization., or indicate Original Work (of the actor).  
+
+Note:  There is no requirement that the actor specify the license to use/contribute the content, or the terms of use, at the time the content is placed into the Media Commons.  Minutes, even days, may pass before the actor gets all the information entered into the system.  But, the Contributed Content must not be available for others to use until a License (authorization to contribute), _and_  Terms of Use have been associated with the Contributed Content.
+
+1. The system displays License Needed (i.e. authorization to contribute this specific content to the Media Commons) with a choice to either Upload the License (authorization), to Provide URL to the License (authorization)., indicate Original Work (of the actor), or "I'll Provide it Later".  
 1. The actor selects the Original Work Option.
-1.  The system acknowledges that it will classify the License to Use as Original Work.
+1. The system acknowledges that it will classify the License to Use as Original Work of the Content Contributor.
 
-The system acknowledges receipt of the Authorization to Use.
 
-1. The system prompts the actor to specify Terms of Use (for others to use this specific content) by displaying a choice to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, or 4) enter text for a Custom Terms of Use.
+1. The system displays Terms of Use Needed (for others to use this specific content) with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, or 4) enter text for a Custom Terms of Use.
 1. The actor selects Option from the Contribute Content Page [TBD sub-page].
 The system displays a page that 
 
@@ -42,7 +44,7 @@ The system displays a page that
 
 1. This use case ends when the added content can be successfully reviewed, to include the license authorization(s), terms of use, and Creators Classification.
 
-There is no requirement that the actor specify the license to use (contribute) the content, or it's terms of use, be specified at the time the content is placed into the Media Commons.  Minutes, even days, may pass before the actor gets all the information entered into the system.  But, the Contributed Content must not be available for others to use until a License (authorization to contribute), _and_  Terms of Use have been associated with the Contributed Content.
+
 
 
 ## Alternate Flows
@@ -55,6 +57,8 @@ End of Upload a File of Content option
 
 
 The actor provides evidence of their authorization to use (add) this specific content.
+Upload the License, Provide URL for the License Option, I'll Add it Later Option.
+The system acknowledges receipt of the License to Use.
 
 Provide a URL for the Terms of Use (file?) alternate flow
 1.  The actor selects the Provide URL for the Terms of Use option.
@@ -68,6 +72,8 @@ Upload Terms of Use (file?) alternate flow
 1. The actor navigates their file system to locate the file(s) to upload.
 1. The actor selects the file to upload to the system.
 End of Upload Terms of Use alternate flow
+
+
 
 
 ## Wireframes
