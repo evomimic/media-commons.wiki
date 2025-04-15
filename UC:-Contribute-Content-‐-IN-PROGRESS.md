@@ -1,8 +1,8 @@
 **Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
 
-This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimension(s) they feel are appropriate to this specific contribution.  At the conclusion of this use case, the contributors content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
+This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimension(s) they feel are appropriate to this specific contribution.  At the conclusion of this use case, the contributor's content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
 
-This Use Case is rather complex, with many alternate flows.  I've therefore elected to split up the larger UC of Contribute Content into four smaller use cases, (see this graphic)
+This Use Case is rather complex, with many alternate flows.  To help me author this draft, I've split up the larger UC of Contribute Content into four four parts (see this graphic).  An update to this use case could further distinguish these parts by providing a Main Flow, Alternate Flows, and Postconditions for each part. .  If needed, each of these four parts could become standalone use cases.  For the present all four parts are blended within the Main and Alternate Flows.
 
 
 **Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->
@@ -13,8 +13,10 @@ This Use Case is rather complex, with many alternate flows.  I've therefore elec
 * Actor is a member of the Commons with a role that grants them permission to contribute content, and a place to store content (e.g. a dedicated folder) (see UC: Add Individual to Commons).
 
 **Post-conditions:**
-* 
-
+* At the end of Add Content - The added Content can be seen as inside the commons, but flagged as Needs License, and Needs Terms of Use (or something equivalent).  There is no requirement for the Actor to do their own classification of their content.
+* At the end of Provide License (Right) to Contribute Specific Content to Media Commons - The flag that the content Needs License is removed.
+* At the end of Specify Terms of (Re)-Use - The flag that the content Needs Terms of Use is removed.
+* At the end of Assign Dimensions (Categories) - The Contributor's Classification of the added content can be reviewed in the Media Commons.
 
 
 **Assumptions:**
@@ -28,8 +30,8 @@ This use case... and tagged with the Creator's Classification Dimensions.
 1. The system presents the Contribute Content Page that offers them the choice to either upload a file or to specify it's URL.
 1. <!-- the Contribute Content page will be hyperlinked to the wireframe included at the bottom of this use case. --> 
 1. The actor chooses the Provide URL Option
-1. The system displays a means for web page navigation.
-1. The actor navigates the web to the desired URL, and cut-and-pastes the URL into the Content field.
+1. The system displays a browser.
+1. The actor navigates the browser, locates the desired URL, and cut-and-pastes the URL into the Content field, and selects an Enter function.
 1. The system acknowledges successful acceptance of the added content.
 
 Note:  For the following steps in the use case; There is no requirement that the actor specify the license to use/contribute the content, or the terms of use (by others), at the time the content is placed into the Media Commons.  Minutes, even days, may pass before the actor gets all the information entered into the system.  But, the content must not be available for others to use until a License (authorization to contribute), _and_  Terms of Use have been associated with the content (Info-Pending Content becomes Contributed Content?  or Contributed Content becomes Available Content?).
