@@ -15,7 +15,7 @@ This use case enables Content Contributor to contribute one or more images to th
 
 
 **Assumptions:**
-The system already has a selection list of Widely-Used Copy Right Agreements
+The system has a selection list of Widely-Used Copy Right Agreements
 
 This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimensions they feel are appropriate to their submission.  At the conclusion of this use case, the contributors content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
 
@@ -29,16 +29,37 @@ This use case enables Content Contributor to contribute one or more images to th
 1. The actor navigates the web to the desired URL, and cut-and-pastes the URL for the Content into the system.
 1. The system acknowledges successful acceptance of the added content.
 
-Note:  There is no requirement that the actor specify the license to use/contribute the content, or the terms of use, at the time the content is placed into the Media Commons.  Minutes, even days, may pass before the actor gets all the information entered into the system.  But, the Contributed Content must not be available for others to use until a License (authorization to contribute), _and_  Terms of Use have been associated with the Contributed Content.
+Note:  For the following steps in the use case; There is no requirement that the actor specify the license to use/contribute the content, or the terms of use, at the time the content is placed into the Media Commons.  Minutes, even days, may pass before the actor gets all the information entered into the system.  But, the content must not be available for others to use until a License (authorization to contribute), _and_  Terms of Use have been associated with the content (Info-Pending Content becomes Contributed Content?).
 
 1. The system displays License Needed (i.e. authorization to contribute this specific content to the Media Commons) with a choice to either Upload the License (authorization), to Provide URL to the License (authorization)., indicate Original Work (of the actor), or "I'll Provide it Later".  
 1. The actor selects the Original Work Option.
-1. The system acknowledges that it will classify the License to Use as Original Work of the Content Contributor.
+1. The system acknowledges that it will classify the License to Use/Contribute as Original Work of the Content Contributor.
 
 
-1. The system displays Terms of Use Needed (for others to use this specific content) with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, or 4) enter text for a Custom Terms of Use.
-1. The actor selects Option from the Contribute Content Page [TBD sub-page].
-The system displays a page that 
+1. The system displays Terms of Use Needed (for others to use this specific content) with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, or 4) Compose Custom Terms of Use (enter text).
+1. The actor chooses to use the drop down list and the system displays a scrollable table of Widely-Used Copy Right Agreements.  Each entry in the table has a Name, Short Description, and the ability for the actor to access the complete description.
+The actor reviews the list and selects one (and only one) Widely-Used Copy Right Agreement.
+The system displays the selected agreement Name and Short Description.
+The actor indicates to the system to accept the selected agreement without modification.
+The system associates the selected agreement with this specific content. 
+
+ALTERNATE FLOWS:  
+Actor selects the Custom Terms of Agreement Option.  
+The system displays a long-text RTF-enabled field.  
+The actor enters text to create a custom terms of use.
+
+Actor creates a Custom Terms of Use by modifying a widely-used agreement:
+1.  The actor Selects the Terms of Use associated with the content.  
+selects to see long description, 
+selects to edit long description
+system does not accept changes until SAVE
+The system removes the previous name and short description of the now modified widely-used..., and provides empty text fields for the actor to enter a Name and Short Description.  
+Actually, no specific order dependencies for Name , Short Description, Details (or Long Description)
+
+
+opens the text field containing the text of the agreement and selects "Edit".
+The system verifies the actor has edit permission and displays the contents of the    With the Terms of Agreement Text Field displayed Upon selection 
+Actor 
 
 1.  The system acknowledges receipt of the Terms of Use
 
