@@ -26,12 +26,12 @@ This use case... and tagged with the Creator's Classification Dimensions.
 1. <!-- the Contribute Content page will be hyperlinked to the wireframe included at the bottom of this use case. --> 
 1. The actor chooses the Provide URL Option
 1. The system displays a means for web page navigation.
-1. The actor navigates the web to the desired URL, and cut-and-pastes the URL into the system.
+1. The actor navigates the web to the desired URL, and cut-and-pastes the URL into the Content field.
 1. The system acknowledges successful acceptance of the added content.
 
-Note:  For the following steps in the use case; There is no requirement that the actor specify the license to use/contribute the content, or the terms of use (by others), at the time the content is placed into the Media Commons.  Minutes, even days, may pass before the actor gets all the information entered into the system.  But, the content must not be available for others to use until a License (authorization to contribute), _and_  Terms of Use have been associated with the content (Info-Pending Content becomes Contributed Content?).
+Note:  For the following steps in the use case; There is no requirement that the actor specify the license to use/contribute the content, or the terms of use (by others), at the time the content is placed into the Media Commons.  Minutes, even days, may pass before the actor gets all the information entered into the system.  But, the content must not be available for others to use until a License (authorization to contribute), _and_  Terms of Use have been associated with the content (Info-Pending Content becomes Contributed Content?  or Contributed Content becomes Available Content?).
 
-1. The system displays "License Needed" (i.e. authorization to contribute this specific content to the Media Commons) with a choice to either Upload the License (authorization), to Provide URL to the License (authorization)., indicate Original Work (of the actor), or "I'll Provide it Later".  
+1. The system displays "License Needed" (i.e. authorization to contribute this specific content to the Media Commons) with a choice to either: 1) Upload the License, 2) Provide URL to the License (authorization), 3) indicate Original Work (of the actor), or 4) "I'll Provide it Later".  
 1. The actor selects the Original Work Option.
 1. The system acknowledges that it will classify the License to Use(Contribute) as "Original Work" of the Content Contributor.
 
