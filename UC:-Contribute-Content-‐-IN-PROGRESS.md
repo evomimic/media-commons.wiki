@@ -39,7 +39,7 @@ Note:  For the following steps in the use case; There is no requirement that the
 1. The system acknowledges that it will classify the License to Use(Contribute) as "Original Work" of the Content Contributor.
 
 
-1. The system displays Terms of Use Needed (for others to use this specific content) with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, 4) Compose Custom Terms of Use (enter text), or 5) I'll provide it Later".
+1. The system displays Terms of Use Needed (for others to use this specific content) with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, 4) Compose Custom Terms of Use (enter text), or 5) "I'll provide it Later".
 1. The actor chooses to use the drop down list and the system displays a scrollable table of Widely-Used Copy Right Agreements.  Each entry in the table has a Name, Short Description, and the ability for the actor to access the complete description.
 The actor reviews the list and selects one (and only one) Widely-Used Copy Right Agreement.
 The system displays the selected agreement Name and Short Description.
