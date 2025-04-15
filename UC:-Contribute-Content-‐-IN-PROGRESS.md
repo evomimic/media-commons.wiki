@@ -97,7 +97,12 @@ End of Upload Terms of Use alternate flow
 
 
 
-## Wireframes
+## Images and Wireframes
+
+
+### Graphic Breakdown of Contribute Content Use Case for Media Commons
+![](https://github.com/user-attachments/assets/b4609697-9c94-4ccd-a87d-45db93d2aa63)
+)
 
 ### Contribute Content Page
 
