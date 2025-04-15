@@ -1,6 +1,9 @@
 **Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
 
-This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimensions they feel are appropriate to this specific contribution.  At the conclusion of this use case, the contributors content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
+This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimension(s) they feel are appropriate to this specific contribution.  At the conclusion of this use case, the contributors content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
+
+This Use Case is rather complex, with many alternate flows.  I've therefore elected to split up the larger UC of Contribute Content into four smaller use cases, (see this graphic)
+
 
 **Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->
 * Content Contributor
