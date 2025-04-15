@@ -1,8 +1,8 @@
 **Description:** <!-- Brief description of the use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
 
-This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimension(s) they feel are appropriate to this specific contribution.  At the conclusion of this use case, the contributor's content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
+This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimension(s) they feel are appropriate to the specific contribution(s).  At the conclusion of this use case, the contributor's content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
 
-This Use Case is rather complex, with many alternate flows.  To help me author this draft, I've split up the larger UC of Contribute Content into four four parts (see this graphic).  An update to this use case could further distinguish these parts by providing a Main Flow, Alternate Flows, and Postconditions for each part. .  If needed, each of these four parts could become standalone use cases.  For the present all four parts are blended within the Main and Alternate Flows.
+This Use Case is rather complex, with many alternate flows.  To help me author this draft, I've split up the larger UC of Contribute Content into four four parts (see this graphic).  An update to this use case could further distinguish these parts by providing a Main Flow, Alternate Flows, and Postconditions for each part. If needed, each of these four parts could become standalone use cases.  For the present all four parts are blended within the Main and Alternate Flows, below.
 
 
 **Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->
@@ -16,13 +16,12 @@ This Use Case is rather complex, with many alternate flows.  To help me author t
 * At the end of Add Content - The added Content can be seen as inside the commons, but flagged as Needs License, and Needs Terms of Use (or something equivalent).  There is no requirement for the Actor to do their own classification of their content.
 * At the end of Provide License (Right) to Contribute Specific Content to Media Commons - The flag that the content Needs License is removed.
 * At the end of Specify Terms of (Re)-Use - The flag that the content Needs Terms of Use is removed.
-* At the end of Assign Dimensions (Categories) - The Contributor's Classification of the added content can be reviewed in the Media Commons.
+* At the end of Assign Dimensions (Categories) - The Creator's Classification Dimensions of the added content can be reviewed in the Media Commons.
 
 
 **Assumptions:**
 The system has a selection list of Widely-Used Copy Right Agreements
 
-This use case... and tagged with the Creator's Classification Dimensions.
 
 ## Main Flow
 
