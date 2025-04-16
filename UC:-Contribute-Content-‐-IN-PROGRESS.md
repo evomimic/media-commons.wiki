@@ -90,16 +90,22 @@ Actor
 
 ## Alternate Flows
 
+### Add Content
+
 1. Upload a File of Content option
 1. The system presents a browser of the Actor's File System.
 1. The actor navigates their file system to locate the file(s) to upload.
 1. The actor indicates the file (or files?) to upload to the system.
 End of Upload a File of Content option
 
+### Provide License (Right) to Contribute Specific Content to Media Commons
 
 The actor provides evidence of their authorization to use (add) this specific content.
 Upload the License, Provide URL for the License Option, I'll Add it Later Option.
 The system acknowledges receipt of the License to Use.
+
+
+### Specify Terms of (Re)-Use, Assign Dimensions (Categories)
 
 Provide a URL for the Terms of Use (file?) alternate flow
 1.  The actor selects the Provide URL for the Terms of Use option.
@@ -114,7 +120,7 @@ Upload Terms of Use (file?) alternate flow
 1. The actor selects the file to upload to the system.
 End of Upload Terms of Use alternate flow
 
-
+### Assign Dimensions (Categories)
 
 
 ## Images and Wireframes
