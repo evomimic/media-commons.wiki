@@ -2,7 +2,9 @@
 
 This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimension(s) they feel are appropriate to the specific contribution(s).  At the conclusion of this use case, the contributor's content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
 
-This Use Case is rather complex, with many alternate flows.  To help me author this draft, I've split up the larger UC of Contribute Content into four four parts (see this graphic).  An update to this use case could further distinguish these parts by providing a Main Flow, Alternate Flows, and Postconditions for each part. If needed, each of these four parts could become standalone use cases.  For the present all four parts are blended within the Main and Alternate Flows, below.
+This Use Case is rather complex, with many alternate flows.  To help me author this draft, I've split up the larger UC of Contribute Content into four four parts (see this graphic).  An update to this use case could further distinguish these parts by providing a Main Flow, Alternate Flows, and Postconditions for each part.  Or, if needed, each of these four parts could become standalone use cases.  For the present all four parts are blended within the Main and Alternate Flows, beginning below this graphic.
+
+![Graphic Breakdown of Contribute Content Use Case for Media Commons](https://github.com/user-attachments/assets/f18e4163-6969-4251-b4d8-68e35207459c)
 
 
 **Actor:** <!-- List of actors involved in the use case. Must include _**initiating actor**_ -->
@@ -111,13 +113,12 @@ End of Upload Terms of Use alternate flow
 
 
 ### Graphic Breakdown of Contribute Content Use Case for Media Commons
-![](https://github.com/user-attachments/assets/b4609697-9c94-4ccd-a87d-45db93d2aa63)
-)
+![Image](https://github.com/user-attachments/assets/f18e4163-6969-4251-b4d8-68e35207459c)
 
 ### Contribute Content Page
 
 ## Issues
 
-### Need discussion on the various "states" content can be in as it progress through this use case.  I've only taken a stab at it.
+Need discussion on the various "states" content can be in as it progress through this use case.  I've only taken a stab at it.
 
 # Implementation Notes
