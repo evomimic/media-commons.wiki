@@ -35,12 +35,12 @@ The system has a selection list of Widely-Used Copy Right Agreements
 
 Note:  For the following steps in the use case; There is no requirement that the actor specify the license to use/contribute the content, or the terms of use (by others), at the time the content is placed into the Media Commons.  Minutes, even days, may pass before the actor gets all the information entered into the system.  But, the content must not be available for others to use until a License (authorization to contribute), _and_  Terms of Use have been associated with the content (Info-Pending Content becomes Contributed Content?  or Contributed Content becomes Available Content?).
 
-1. The system displays "License Needed" (i.e. authorization to contribute this specific content to the Media Commons) with a choice to either: 1) Upload the License, 2) Provide URL to the License (authorization), 3) indicate Original Work (of the actor), or 4) "I'll Provide it Later".  
+1. The system displays "License Needed" (i.e. authorization to contribute this specific content to the Media Commons) for the Added Content with a choice for the actor to either: 1) Upload the License, 2) Provide URL to the License (authorization), 3) indicate Original Work (of the actor), or 4) "I'll Provide it Later".  
 1. The actor selects the Original Work Option.
 1. The system acknowledges that it will classify the License to Use(Contribute) as "Original Work" of the Content Contributor.
 
 
-1. The system displays Terms of Use Needed (for others to use this specific content) with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, 4) Compose Custom Terms of Use (enter text), or 5) "I'll provide it Later".
+1. The system displays Terms of Use Needed (for others to use this specific content) for the Added Content with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, 4) Compose Custom Terms of Use (enter text), or 5) "I'll provide it Later".
 1. The actor chooses to use the drop down list and the system displays a scrollable table of Widely-Used Copy Right Agreements.  Each entry in the table has a Name, Short Description, and the ability for the actor to access the complete description.
 The actor reviews the list and selects one (and only one) Widely-Used Copy Right Agreement.
 The system displays the selected agreement Name and Short Description.
@@ -50,19 +50,25 @@ The system associates the selected agreement with this specific content.
 ALTERNATE FLOWS:  
 Actor selects the Custom Terms of Agreement Option.  
 The system displays a long-text RTF-enabled field.  
-The actor enters text to create a custom terms of use.
+The actor types text to create a Custom Terms of Use and when ready Enters the text into the system.
+The system associates the entry with this specific Content.
 
 Actor creates a Custom Terms of Use by modifying a widely-used agreement:
-1.  The actor Selects the Terms of Use associated with the content.  
-selects to see long description, 
-selects to edit long description
-system does not accept changes until SAVE
-The system removes the previous name and short description of the now modified widely-used..., and provides empty text fields for the actor to enter a Name and Short Description.  
-Actually, no specific order dependencies for Name , Short Description, Details (or Long Description)
+1.  The actor Selects the Terms of Use associated with the content, selects to view the Long Description, and selects to edit/customize the Long Description.
+1.  The system verifies the actor has edit permission and enables the contents of the Long Description to be edited/customized.  
+2.  The actor has the option to Cancel the edit without modification.
+1.  The system does not accept customizations of the Long Description until the actor selects SAVE/ENTER.  
+1.  The system changes the values in the Name and Short Description fields (to grey font, or blank field), and prompts the actor to modify these fields of the now-modified-widely-used Terms of Use Agreement.
+The actor customizes the Name and Short Description fields and selects SAVE/ENTER, as he/she/they wish, but customization is not a requirement.
+The system displays an indication that the widely-Used agreement has been Customized, and provides the actor the ability to view the Widely-Used Agreement in it's unmodified form.  
+
+******* the values of the Name and Short Description can remain the same as the Widely-Used..., if the actor wishes, but the "Customized indication will be displayed regardless.
+checks that the entered text strings do not match any Name or Short Description of any Widely-Used Terms of Agreement
+Note: There is an order dependency, Name and Short Description of a Widely-Used Terms of Use Agreement are Read-Only until a modification of it's Long Description has been entered and accepted by the system.  From that point on-ward, the Name and Short Description can be modified by the actor even when there are no additional modifications to the Long Description.
 
 
 opens the text field containing the text of the agreement and selects "Edit".
-The system verifies the actor has edit permission and displays the contents of the    With the Terms of Agreement Text Field displayed Upon selection 
+    With the Terms of Agreement Text Field displayed Upon selection 
 Actor 
 
 1.  The system acknowledges receipt of the Terms of Use
@@ -111,5 +117,7 @@ End of Upload Terms of Use alternate flow
 ### Contribute Content Page
 
 ## Issues
+
+### Need discussion on the various "states" content can be in as it progress through this use case.  I've only taken a stab at it.
 
 # Implementation Notes
