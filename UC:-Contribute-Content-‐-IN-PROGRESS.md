@@ -27,7 +27,7 @@ The system has a selection list of Widely-Used Copy Right Agreements
 
 ## Main Flow
 
-### Add Content, Provide License (Right) to Contribute Specific Content to Media Commons, Specify Terms of (Re)-Use, Assign Dimensions (Categories)
+### Add Content
 
 1. This use case starts when a Content Contributor invokes the Add Content function.
 1. The system presents the Contribute Content Page that offers them the choice to either upload a file or to specify it's URL.
@@ -46,7 +46,7 @@ Note:  For the following steps in the use case; There is no requirement that the
 1. The actor selects the Original Work Option.
 1. The system acknowledges that it will classify the License to Use(Contribute) as "Original Work" of the Content Contributor.
 
-### Specify Terms of (Re)-Use, Assign Dimensions (Categories)
+### Specify Terms of (Re)-Use
 
 1. The system displays "Terms of Use Needed" (for others to use this specific content) for the Added Content with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, 4) Compose Custom Terms of Use (enter text), or 5) "I'll provide it Later".
 1. The actor chooses to use the drop down list and the system displays a scrollable table of Widely-Used Copy Right Agreements.  Each entry in the table has a Name, Short Description, and the ability for the actor to access the complete description.
@@ -57,7 +57,7 @@ The system associates the selected agreement with this specific content.
 
 ### Assign Dimensions (Categories)
 
-ALTERNATE FLOWS:  
+## ALTERNATE FLOWS:  
 Actor selects the Custom Terms of Agreement Option.  
 The system displays a long-text RTF-enabled field.  
 The actor types text to create a Custom Terms of Use and when ready Enters the text into the system.
