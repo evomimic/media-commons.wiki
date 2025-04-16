@@ -2,7 +2,7 @@
 
 This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimension(s) they feel are appropriate to the specific contribution(s).  At the conclusion of this use case, the contributor's content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
 
-This Use Case is rather complex, with many alternate flows.  To help me author this draft, I've split up the larger UC of Contribute Content into four four parts (see this graphic).  An update to this use case could further distinguish these parts by providing a Main Flow, Alternate Flows, and Postconditions for each part.  Or, if needed, each of these four parts could become standalone use cases.  For the present all four parts are blended within the Main and Alternate Flows, beginning below this graphic.
+This Use Case is rather complex, with many alternate flows.  To help me author this draft, I've split up the larger UC of Contribute Content into four four parts, as shown in [Graphic Breakdown of Contribute Content Use Case for Media Commons].  An update to this use case could further distinguish these parts by providing a Main Flow, Alternate Flows, and Postconditions for each part.  Or, if needed, each of these four parts could become standalone use cases.  For the present all four parts are blended within the Main and Alternate Flows, beginning below this graphic.
 
 ![Graphic Breakdown of Contribute Content Use Case for Media Commons](https://github.com/user-attachments/assets/f18e4163-6969-4251-b4d8-68e35207459c)
 
@@ -27,6 +27,8 @@ The system has a selection list of Widely-Used Copy Right Agreements
 
 ## Main Flow
 
+### Add Content, Provide License (Right) to Contribute Specific Content to Media Commons, Specify Terms of (Re)-Use, Assign Dimensions (Categories)
+
 1. This use case starts when a Content Contributor invokes the Add Content function.
 1. The system presents the Contribute Content Page that offers them the choice to either upload a file or to specify it's URL.
 1. <!-- the Contribute Content page will be hyperlinked to the wireframe included at the bottom of this use case. --> 
@@ -37,17 +39,23 @@ The system has a selection list of Widely-Used Copy Right Agreements
 
 Note:  For the following steps in the use case; There is no requirement that the actor specify the license to use/contribute the content, or the terms of use (by others), at the time the content is placed into the Media Commons.  Minutes, even days, may pass before the actor gets all the information entered into the system.  But, the content must not be available for others to use until a License (authorization to contribute), _and_  Terms of Use have been associated with the content (Info-Pending Content becomes Contributed Content?  or Contributed Content becomes Available Content?).
 
+
+### Provide License (Right) to Contribute Specific Content to Media Commons
+
 1. The system displays "License Needed" (i.e. authorization to contribute this specific content to the Media Commons) for the Added Content with a choice for the actor to either: 1) Upload the License, 2) Provide URL to the License (authorization), 3) indicate Original Work (of the actor), or 4) "I'll Provide it Later".  
 1. The actor selects the Original Work Option.
 1. The system acknowledges that it will classify the License to Use(Contribute) as "Original Work" of the Content Contributor.
 
+### Specify Terms of (Re)-Use, Assign Dimensions (Categories)
 
-1. The system displays Terms of Use Needed (for others to use this specific content) for the Added Content with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, 4) Compose Custom Terms of Use (enter text), or 5) "I'll provide it Later".
+1. The system displays "Terms of Use Needed" (for others to use this specific content) for the Added Content with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, 4) Compose Custom Terms of Use (enter text), or 5) "I'll provide it Later".
 1. The actor chooses to use the drop down list and the system displays a scrollable table of Widely-Used Copy Right Agreements.  Each entry in the table has a Name, Short Description, and the ability for the actor to access the complete description.
 The actor reviews the list and selects one (and only one) Widely-Used Copy Right Agreement.
-The system displays the selected agreement Name and Short Description.
+The system displays the selected agreement Name and Short Description now associated with the Added Content.
 The actor indicates to the system to accept the selected agreement without modification.
 The system associates the selected agreement with this specific content. 
+
+### Assign Dimensions (Categories)
 
 ALTERNATE FLOWS:  
 Actor selects the Custom Terms of Agreement Option.  
