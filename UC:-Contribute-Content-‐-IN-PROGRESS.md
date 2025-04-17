@@ -48,40 +48,13 @@ Note:  For the following steps in the use case; There is no requirement that the
 
 ### Specify Terms of (Re)-Use
 
-1. The system displays "Terms of Use Needed" (for others to use this specific content) for the Added Content with a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, 4) Compose Custom Terms of Use (enter text), or 5) "I'll provide it Later".
+1. The system displays "Terms of Use Needed" for the Added Content and a choice for the actor to either: 1) Upload a File with the terms, 2) Provide a URL containing the terms, 3) select from a drop down list of Widely-Used Copy Right Agreements, 4) Compose Custom Terms of Use (enter text), or 5) "I'll provide it Later".
 1. The actor chooses to use the drop down list and the system displays a scrollable table of Widely-Used Copy Right Agreements.  Each entry in the table has a Name, Short Description, and the ability for the actor to access the complete description.
 The actor reviews the list and selects one (and only one) Widely-Used Copy Right Agreement.
-The system displays the selected agreement Name and Short Description now associated with the Added Content.
-The actor indicates to the system to accept the selected agreement without modification.
-The system associates the selected agreement with this specific content. 
+The system associates the selected agreement with this specific content and displays the selected agreement Name and Short Description.
 
 ### Assign Dimensions (Categories)
 
-## ALTERNATE FLOWS:  
-Actor selects the Custom Terms of Agreement Option.  
-The system displays a long-text RTF-enabled field.  
-The actor types text to create a Custom Terms of Use and when ready Enters the text into the system.
-The system associates the entry with this specific Content.
-
-Actor creates a Custom Terms of Use by modifying a widely-used agreement:
-1.  The actor Selects the Terms of Use associated with the content, selects to view the Long Description, and selects to edit/customize the Long Description.
-1.  The system verifies the actor has edit permission and enables the contents of the Long Description to be edited/customized.  
-2.  The actor has the option to Cancel the edit without modification.
-1.  The system does not accept customizations of the Long Description until the actor selects SAVE/ENTER.  
-1.  The system changes the values in the Name and Short Description fields (to grey font, or blank field), and prompts the actor to modify these fields of the now-modified-widely-used Terms of Use Agreement.
-The actor customizes the Name and Short Description fields and selects SAVE/ENTER, as he/she/they wish, but customization is not a requirement.
-The system displays an indication that the widely-Used agreement has been Customized, and provides the actor the ability to view the Widely-Used Agreement in it's unmodified form.  
-
-******* the values of the Name and Short Description can remain the same as the Widely-Used..., if the actor wishes, but the "Customized indication will be displayed regardless.
-checks that the entered text strings do not match any Name or Short Description of any Widely-Used Terms of Agreement
-Note: There is an order dependency, Name and Short Description of a Widely-Used Terms of Use Agreement are Read-Only until a modification of it's Long Description has been entered and accepted by the system.  From that point on-ward, the Name and Short Description can be modified by the actor even when there are no additional modifications to the Long Description.
-
-
-opens the text field containing the text of the agreement and selects "Edit".
-    With the Terms of Agreement Text Field displayed Upon selection 
-Actor 
-
-1.  The system acknowledges receipt of the Terms of Use
 
 1. This use case ends when the added content can be successfully reviewed, to include the license authorization(s), terms of use, and Creators Classification.
 
@@ -119,6 +92,32 @@ Upload Terms of Use (file?) alternate flow
 1. The actor navigates their file system to locate the file(s) to upload.
 1. The actor selects the file to upload to the system.
 End of Upload Terms of Use alternate flow
+
+Actor selects the Custom Terms of Use Agreement Option.  
+The system displays a long-text RTF-enabled field.  
+The actor types text (or cut-and-pastes) to create a Custom Terms of Use and when ready Enters the text into the system.
+The system associates the entry with this specific Content.
+
+Actor creates a Custom Terms of Use by modifying a widely-used agreement:
+1.  The actor Selects the Terms of Use associated with the content, selects to view the Long Description, and selects to edit/customize the Long Description.
+1.  The system verifies the actor has edit permission and enables the contents of the Long Description to be edited/customized.  
+2.  The actor has the option to Cancel the edit without modification.
+1.  The system does not accept customizations of the Long Description until the actor selects SAVE/ENTER.  
+1.  The system changes the values in the Name and Short Description fields (to grey font, or blank field), and prompts the actor to modify these fields of the now-modified-widely-used Terms of Use Agreement.
+The actor customizes the Name and Short Description fields and selects SAVE/ENTER, as he/she/they wish, but customization is not a requirement.
+The system displays an indication that the widely-Used agreement has been Customized, and provides the actor the ability to view the Widely-Used Agreement in it's unmodified form.  
+
+******* the values of the Name and Short Description can remain the same as the Widely-Used..., if the actor wishes, but the "Customized indication will be displayed regardless.
+checks that the entered text strings do not match any Name or Short Description of any Widely-Used Terms of Agreement
+Note: There is an order dependency, Name and Short Description of a Widely-Used Terms of Use Agreement are Read-Only until a modification of it's Long Description has been entered and accepted by the system.  From that point on-ward, the Name and Short Description can be modified by the actor even when there are no additional modifications to the Long Description.
+
+
+opens the text field containing the text of the agreement and selects "Edit".
+    With the Terms of Agreement Text Field displayed Upon selection 
+Actor 
+
+1.  The system acknowledges receipt of the Terms of Use
+
 
 ### Assign Dimensions (Categories)
 
