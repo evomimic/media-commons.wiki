@@ -3,7 +3,7 @@
 
 ### Description:
 <!-- Brief description of the demo use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
-
+This use case enables Content Contributor to contribute one or more images to the Media Commons, offering evidence of their license to the content, specifying how it may be used by others, and selecting the Commons Classification Dimension(s) they feel are appropriate to the specific contribution(s). At the conclusion of this use case, the contributor's content will be in the commons media library, marked with evidence of authorship and terms of use, and tagged with the Creator's Classification Dimensions.
 
 
 ### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ -->  Content Contributor
@@ -12,7 +12,7 @@
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
 #### Essential Elements
 * Ability to submit original content via URL or upload
-* Ensure Content Contributor has the authority to share this content in the Media Commons
+* Ensure Content Contributor has the authority/permissions to share/place this content in the Media Commons
 * Require Content Contributor to specify terms of re-use by selecting from a list of stewarded license types
 * Require Content Contributor to classify the content using tags from at least one classification dimension (determined by the Commons Stewards) 
 
@@ -23,7 +23,9 @@
 * Ability to skip steps, save incomplete submittal requests, then find and complete them
 
 ### Issues / Questions
-1.
-1.
+1.  Potential demo talking point of future capability - allow an organization to submit all or part of their media content as a collection, which may include; a blanket authorization to contribute (e.g. original work and licensed), and a blanket terms of use.  Need to explore how the system will handle when there is a mix of authorization types, and multiple flavors of terms of use.
+1.  Need Discussion on whether the submitted content is a copy, or the original.
+1.  Need discussion on future ability for a Content Creator Actor doing the work of creation in "the nursery" of the commons.
+1. Question: Should the term "Authorization" refer to _actor_ permissions to put things in the commons, or to the original creator giving permission for someone else to put specific content in the commons?
 
 ### Demo Notes (captured during demo walk-throughs)
