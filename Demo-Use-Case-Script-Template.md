@@ -11,16 +11,10 @@
 ### What to Demonstrate for this use case
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
 #### Essential Elements
-* Ability to submit original content via URL or upload
-* Ensure Content Contributor has the authority to share this content in the Media Commons
-* Require Content Contributor to specify terms of re-use by selecting from a list of stewarded license types
-* Require Content Contributor to classify the content using tags from at least one classification dimension (determined by the Commons Stewards) 
+* 
 
 #### Optional Elements
-* Ability to submit non-original content, but with proof of license (e.g., an email from author of content granting the Content Contributor the rights to share, OR evidence the content is in the public domain)
-* Allow optional ability for Content Contributor to classify the content in additional Classification Dimensions (beyond the required dimension(s)).
-* Ability for Content Contributor to suggest their own classification tags.
-* Ability to skip steps, save incomplete submittal requests, then find and complete them
+* 
 
 ### Issues / Questions
 1.
