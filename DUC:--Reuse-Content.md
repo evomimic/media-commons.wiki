@@ -12,6 +12,7 @@ This use case enables Content Reuser to search Content in the Media Library, fin
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
 #### Essential Elements
 * Ability to peruse/filter across all of the organizations Customized Classification Dimensions (from DUC: Curate Organization Content) 
+* Actor specifies search on his/her/their Life Code dimensions
 * Include filtering on an actor supplied text string.
 * View the terms of use for any content returned by search/filter.
 * Select one or more of the content returned by the search and upload it/them into the organizations workspace (see issues)
