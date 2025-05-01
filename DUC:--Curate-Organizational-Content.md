@@ -6,12 +6,16 @@
 
 
 
-### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ -->
+### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Organization Curator
 
 ### What to Demonstrate for this use case
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
 #### Essential Elements
-* 
+* Ability to search for images in the Media Commons, by various search criteria (e.g. the classification dimensions, keywords, and date added)
+* Ability to select images from the search results to include in their Organization's Media Library.
+* Classify those images according to their own organizations classification dimension.  
+
+ADD ANOTHER DUC: FOR CURATING AN ORGANIZATIONS CLASSIFICATION DIMENSIONS
 
 #### Optional Elements
 * 
