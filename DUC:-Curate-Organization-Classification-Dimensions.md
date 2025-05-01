@@ -12,8 +12,8 @@
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
 #### Essential Elements
 * The ability to see the classification dimensions established by the commons.
-* Select the dimensions relevant/desired for the organization.
-* Ability to add new classification dimension(s) not in the commons, and make them available to the organization.
+* The ability to select the dimensions relevant/desired to the organization.
+* The ability to add new classification dimension(s) (i.e that are not in the commons), and make them available to the organization.
 
 
 #### Optional Elements
