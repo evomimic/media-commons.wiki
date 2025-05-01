@@ -12,10 +12,9 @@ This use case enables Content Reuser to search Content in the Media Library, fin
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
 #### Essential Elements
 * Ability to peruse/filter across all of the organizations Customized Classification Dimensions (from DUC: Curate Organization Content) 
-* Actor specifies search on his/her/their Life Code dimensions
-* Include filtering on an actor supplied text string.
-* View the terms of use for any content returned by search/filter.
-* Select one or more of the content returned by the search and upload it/them into the organizations workspace (see issues)
+* Find relevant images based on their search criteria, which includes categories from the Organizations classification dimensions and/or text strings.  
+* The system should not present images that carry terms of use which won't work.  
+* Select one or more of the content returned by the search and incorporate that content into a media message (e.g., IG, Facebook, Blog, etc.)  
 
 #### Optional Elements
 * Incorporate as much set theory into composite filtering as possible, i.e. UNION, INTERSECTION (others?) of filters on multiple dimensions, e.g. 1. Interconnectedness (from Planetary Culture), 2. Community Involvement (from an Organization's Dimension, 3) Multiple adults, multiple children, outdoors, some dogs (from Image Composition Description).  [doesn't need to be this specific example].
@@ -27,5 +26,6 @@ This use case enables Content Reuser to search Content in the Media Library, fin
 1.  Discuss/Explore - how important is it to demo that content copied from the Commons can never be separated from its "Terms of Use" while on the distribution path to the general public.
 1.  Explore/discuss the classification 
 1.  Establishment of a "Return Path"
+* Actor specifies search on his/her/their Life Code dimensions
 
 ### Demo Notes (captured during demo walk-throughs)
