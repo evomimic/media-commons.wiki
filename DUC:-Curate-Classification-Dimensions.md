@@ -6,7 +6,7 @@
 
 
 
-### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ -->
+### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Commons Content Curator
 
 ### What to Demonstrate for this use case
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
