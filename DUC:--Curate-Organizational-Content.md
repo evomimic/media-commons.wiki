@@ -15,7 +15,6 @@
 * Ability to select images from the search results to include in their Organization's Media Library.
 * Classify those images according to their own organizations classification dimension.  
 
-ADD ANOTHER DUC: FOR CURATING AN ORGANIZATIONS CLASSIFICATION DIMENSIONS
 
 #### Optional Elements
 * 
