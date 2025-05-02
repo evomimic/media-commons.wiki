@@ -5,7 +5,6 @@
 <!-- Brief description of the demo use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
 
 LIST OF USE CASES -
-* DUC: Establish Shared Purpose
 * DUC: Evolve Governance Model
 * DUC: Join Commons as Org
 * DUC: Join Commons as Individual
