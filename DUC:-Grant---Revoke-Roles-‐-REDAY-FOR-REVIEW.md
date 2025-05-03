@@ -3,9 +3,11 @@
 
 ### Description:
 <!-- Brief description of the demo use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
-This use case allows a Steward to assign/un-assign the roles an individual is allowed to perform in the commons.  Presently, the roles envisioned for the Media Commons are the set of actors i.e., Content Creator, Commons Curator, Org Curator, Content Re-user, and Steward.  
+This use case allows a Steward to assign/un-assign the roles an individual is allowed to perform in the commons on the behalf of their organization.  Presently, the roles envisioned for the Media Commons are the set of actors i.e., Content Creator, Commons Curator, Org Curator, Content Re-user, and Steward.  
 
 ### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Steward
+
+
 
 ### What to Demonstrate for this use case
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
