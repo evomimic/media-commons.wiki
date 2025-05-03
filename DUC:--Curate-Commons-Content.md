@@ -3,15 +3,18 @@
 
 ### Description:
 <!-- Brief description of the demo use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
+This use case enables a Commons Steward to identify candidate images to include in the commons, add those images, and classify them according to the Commons Classification Dimensions.  The use case ends with the ability to peruse the "classified" images in Media Library.
 
 
-
-### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ -->
+### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Commons Curator
 
 ### What to Demonstrate for this use case
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
 #### Essential Elements
-* 
+* The ability to view images in the Media Library and how each image is classified.
+* The ability to change how an image is classified.
+* The ability for the Commons Curator/Steward? to upload or provide URL for (new) images to be placed into the Media Commons.
+* The ability to classify new images using the Commons Classification Dimensions.
 
 #### Optional Elements
 * 
