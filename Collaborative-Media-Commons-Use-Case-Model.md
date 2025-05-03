@@ -6,6 +6,13 @@ The intent is to sketch an initial set of use case flows that can be used to rap
 ## Basic Idea
 The core concept is the creation of a _**shared image commons**_ among organizations with similar goals related to the _Great Transition_. The commons would enable these organizations to contribute, share and reuse media content—such as social media images—to amplify their reach and impact.
 
+### Assumptions:
+1. A commons only has organizations as members
+1. There are no individuals that are not part of an organization  (Individuals represent their organization), 
+1. Initially the initial Org Steward for an Organization is established as part of the member on-boarding process. 
+1. The responsibilities of Org Stewards are: curate Organization Classification Dimensions and content, grant and revoke roles to individual representatives of the organization, represent their organization in commons governance activities, (i.e. all Org Stewards are also Commons Stewards).  
+
+
 ### Basic Capabilities
 
 ## Use Case Model Diagram
