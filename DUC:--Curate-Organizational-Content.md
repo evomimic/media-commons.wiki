@@ -3,7 +3,7 @@
 
 ### Description:
 <!-- Brief description of the demo use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
-
+This use case enables an Org Curator to review images in the commons, select those that are relevant to their organization, and classify them in additional dimensions their organization uses/prefers.
 
 
 ### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Organization Curator
