@@ -3,8 +3,7 @@
 
 ### Description:
 <!-- Brief description of the demo use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
-This use case enables an Org Curator to review images in the commons, select those that are relevant to their organization and classify them in additional dimensions their organization uses/prefers.
-
+This use case enables an Org Curator to setup up the classification dimensions that should be used to classify commons content made available to the organization.  
 
 ### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Org Curator
 
@@ -12,7 +11,7 @@ This use case enables an Org Curator to review images in the commons, select tho
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
 #### Essential Elements
 * The ability to see the classification dimensions established by the commons.
-* The ability to select the dimensions relevant/desired to the organization.
+* The ability to specify which existing commons dimensions are relevant/desired to the organization.
 * The ability to add new classification dimension(s) (i.e that are not in the commons), and make them available to the organization.
 
 
