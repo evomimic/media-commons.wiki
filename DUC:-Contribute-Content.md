@@ -28,4 +28,7 @@ This use case enables Content Contributor to contribute one or more images to th
 1.  Need discussion on future ability for a Content Creator Actor doing the work of creation in "the nursery" of the commons.
 1. Question: Should the term "Authorization" refer to _actor_ permissions to put things in the commons, or to the original creator giving permission for someone else to put specific content in the commons?
 
+
+### Demo Preparation Notes
+
 ### Demo Notes (captured during demo walk-throughs)
