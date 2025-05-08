@@ -12,11 +12,10 @@
 #### Org Management Subsystem
 * [Curate Org Classification Dimensions](https://github.com/evomimic/media-commons/wiki/DUC:-Curate-Organization-Classification-Dimensions)
 * [Grant / Revoke Roles](https://github.com/evomimic/media-commons/wiki/DUC:-Grant-or-Revoke-Roles)
-* [Invite / Remove Individuals from Org](?)
-* [Accept Invite](
-
-
+* Invite / Remove Individuals from Org -- TBD
+* Accept Invite -- TBD
 
 #### Commons Management Subsystem
-[Join Commons as Org](https://github.com/evomimic/media-commons/wiki/DUC:-Join-Commons-as-Org)
-[Evolve Governance Model(?)
+* [Join Commons as Org](https://github.com/evomimic/media-commons/wiki/DUC:-Join-Commons-as-Org)
+* Curate Classification Dimensions -- TBD
+* Evolve Governance Model -- TBD
