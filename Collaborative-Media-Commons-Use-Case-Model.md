@@ -19,7 +19,7 @@ The core concept is the creation of a _**shared image commons**_ among organizat
 
 The use cases in scope for the initial prototype are shown in the following diagram.
 
-![image](https://github.com/user-attachments/assets/5ad69c45-0022-4663-949f-7a268b1002c4)
+![image](https://github.com/user-attachments/assets/1289d4d5-40f5-4db1-b326-f0a11ab999aa)
 
 
 ## Actors
