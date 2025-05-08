@@ -4,12 +4,6 @@
 ### Description:
 <!-- Brief description of the demo use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
 
-LIST OF USE CASES -
-* 
-* DUC: Join Commons as Org
-* DUC: Join Commons as Individual
-* DUC: Grant/Revoke Roles
-
 ### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Steward
 
 ### What to Demonstrate for this use case
