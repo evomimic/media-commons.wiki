@@ -1,4 +1,4 @@
-[Evolutionary Leaders Media Commons Project](https://github.com/evomimic/media-commons/wiki/Home)
+### [Evolutionary Leaders Media Commons Project](https://github.com/evomimic/media-commons/wiki/Home)
 
 * [Use Case Model](https://github.com/evomimic/media-commons/wiki/Collaborative-Media-Commons-Use-Case-Model)
 * [View Media Commons Home Page](https://github.com/evomimic/media-commons/wiki/DUC:-View-Media-Commons-Home-Page)
