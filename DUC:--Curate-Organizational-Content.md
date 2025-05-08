@@ -6,7 +6,7 @@
 This use case enables an Org Curator to review images in the commons, select those that are relevant to their organization, and classify them in additional dimensions their organization uses/prefers.
 
 
-### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Organization Curator
+### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Org Curator
 
 ### What to Demonstrate for this use case
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
@@ -21,6 +21,9 @@ This use case enables an Org Curator to review images in the commons, select tho
 
 ### Issues / Questions
 1.
+1.
+
+### Demo Preparation Notes
 1.
 
 ### Demo Notes (captured during demo walk-throughs)
