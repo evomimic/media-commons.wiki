@@ -2,8 +2,7 @@
 <!-- Copy and paste this content into a new wiki page for each demo use case -->
 
 ### Description:
-<!-- Brief description of the demo use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
-
+<!-- Brief description of the demo use case. Should include initiating actor and a brief description of the outcome(s) of this use case --
 
 
 ### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Commons Curator
