@@ -3,7 +3,7 @@
 
 ### Description:
 <!-- Brief description of the demo use case. Should include initiating actor and a brief description of the outcome(s) of this use case --
-
+This use case enables an Org Curator to setup up the classification dimensions that should be used to classify commons content made available to the organization.  
 
 ### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Commons Curator
 
