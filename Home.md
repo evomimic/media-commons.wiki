@@ -6,7 +6,7 @@ See [Concept Doc](https://docs.google.com/document/d/1ywqsWO1RN4HObEU1S9t85x7SVm
 
 ## Our Project Plan
 
-![image](https://github.com/user-attachments/assets/22f0ce8c-ea06-4a68-89ef-f0751a5b8461)
+![image](https://github.com/user-attachments/assets/decc5099-af42-4e1b-a353-2ed9dfdbe7f2)
 
 ## 
 
