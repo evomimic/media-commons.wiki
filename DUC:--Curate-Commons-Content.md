@@ -3,7 +3,7 @@
 
 ### Description:
 <!-- Brief description of the demo use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
-This use case enables a Commons Steward to identify candidate images to include in the commons, add those images, and classify them according to the Commons Classification Dimensions.  The use case ends with the ability to peruse the "classified" images in Media Library.
+This use case enables a Commons Curator to identify candidate images to include in the commons, add those images, and classify them according to the Commons Classification Dimensions.  The use case ends with the ability to peruse the "classified" images in Media Library.
 
 
 ### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Commons Curator
@@ -21,6 +21,9 @@ This use case enables a Commons Steward to identify candidate images to include 
 
 ### Issues / Questions
 1.
+1.
+
+### Demo Preparation Notes
 1.
 
 ### Demo Notes (captured during demo walk-throughs)
