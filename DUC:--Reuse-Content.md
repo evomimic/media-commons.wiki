@@ -28,4 +28,6 @@ This use case enables Content Reuser to search Content in the Media Library, fin
 1.  Establishment of a "Return Path"
 * Actor specifies search on his/her/their Life Code dimensions
 
+### Demo Preparation Notes ()
+
 ### Demo Notes (captured during demo walk-throughs)
