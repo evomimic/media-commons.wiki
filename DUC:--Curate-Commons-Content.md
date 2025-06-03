@@ -12,9 +12,7 @@ This use case enables a Commons Curator to identify candidate images to include 
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
 #### Essential Elements
 * The ability to view images in the Media Library and how each image is classified.
-* The ability to change how an image is classified.
-* The ability for the Commons Curator/Steward? to upload or provide URL for (new) images to be placed into the Media Commons.
-* The ability to classify new images using the Commons Classification Dimensions.
+* The ability to change / add image classifications from the set of commons-relevant Classification Dimensions
 
 #### Optional Elements
 * 
