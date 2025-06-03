@@ -6,7 +6,7 @@
 This use case enables Content Reuser to search Content in the Media Library, find desired content, examine its terms of (re)use, and bring that content out of the commons into his/her/their organization.   At the conclusion of this use case the content is available to the organization for "packaging" into one (or more) "media message(s)".
 
 
-### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Content Reuser.  For the demo we can assume the Content Reuser is in an Member Organization of the Media Commons.
+### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Content Reuser
 
 ### What to Demonstrate for this use case
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
