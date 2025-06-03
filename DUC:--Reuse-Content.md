@@ -3,7 +3,7 @@
 
 ### Description:
 <!-- Brief description of the demo use case. Should include initiating actor and a brief description of the outcome(s) of this use case -->
-This use case enables Content Reuser to search Content in the Media Library, find desired content, examine its terms of (re)use, and bring that content out of the commons into his/her/their organization.   At the conclusion of this use case the content is available to the organization for "packaging" into one (or more) "media message(s)".
+This use case enables an organization's Content Reuser to search that organization's content in the Media Library, find desired content, examine its terms of use, and bring that select that content for download and use.  At the conclusion of this use case the content is available to the organization for "packaging" into one (or more) "media message(s)".
 
 
 ### Actors: <!-- List of actors involved in the demo use case. Must include _**initiating actor**_ --> Content Reuser
@@ -11,9 +11,8 @@ This use case enables Content Reuser to search Content in the Media Library, fin
 ### What to Demonstrate for this use case
 <!-- What are some Essential Elements the demo MUST show, and some Optional Elements it may be desirable for the demo to show -->
 #### Essential Elements
-* Ability to peruse/filter across all of the organizations Customized Classification Dimensions (from DUC: Curate Organization Classification Dimensions) 
-* Find relevant images based on their search criteria, which includes categories from the Organizations classification dimensions and/or text strings.  
-* The system should not present images that carry terms of use which won't work.  
+* Search the subset of the Commons content
+* Find relevant images based on their search criteria, which includes classification dimensions, text strings, usage licenses.  
 * Select one or more of the content returned by the search and incorporate that content into a media message (e.g., IG, Facebook, Blog, etc.)  
 
 #### Optional Elements
